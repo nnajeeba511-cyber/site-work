@@ -1,0 +1,38 @@
+@media screen and (min-width:768px) and (max-width:1440px){
+    
+}
+.bgimg{
+      background-image: url(img2.avif);
+      height: 100vh;
+      border: none;
+      background-size: cover;
+      background-repeat: no-repeat;
+     
+        
+        
+    }
+.text1{
+  padding-top: 10rem;
+
+ 
+}
+.bgimg2{
+  background-image: url(img7.avif);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+.bgimg3{
+      background-image: url(img12.avif);
+      height: 100vh;
+      border: none;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+     
+        
+        
+    }
+
